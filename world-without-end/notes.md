@@ -70,9 +70,7 @@ POV: Caris
 
 ## Chapter 26, Page 307
 
-## Chapter 27
-
-Page: absent
+## Chapter 27, Page
 
 ## Chapter 28, Page 320
 
@@ -80,13 +78,127 @@ Page: absent
 
 ## Chapter 30, Page 265
 
-## Chapter 31
-
-Page: absent
+## Chapter 31, Page
 
 ## Chapter 32, Page 381
 
 ## Chapter 33, Page 287
+
+## Chapter 34, Page
+
+## Chapter 35, Page
+
+## Chapter 36, Page
+
+## Chapter 37, Page
+
+## Chapter 38, Page
+
+## Chapter 39, Page
+
+## Chapter 40, Page
+
+## Chapter 41, Page
+
+## Chapter 42, Page
+
+## Chapter 43, Page
+
+## Chapter 44, Page
+
+## Chapter 45, Page
+
+## Chapter 46, Page
+
+## Chapter 47, Page
+
+## Chapter 48, Page
+
+## Chapter 49, Page
+
+## Chapter 50, Page
+
+## Chapter 51, Page
+
+## Chapter 52, Page
+
+## Chapter 53, Page
+
+## Chapter 54, Page
+
+## Chapter 55, Page
+
+## Chapter 56, Page
+
+## Chapter 57, Page
+
+## Chapter 58, Page
+
+## Chapter 59, Page
+
+## Chapter 60, Page
+
+## Chapter 61, Page
+
+## Chapter 62, Page
+
+## Chapter 63, Page
+
+## Chapter 64, Page
+
+## Chapter 65, Page
+
+## Chapter 66, Page
+
+## Chapter 67, Page
+
+## Chapter 68, Page
+
+## Chapter 69, Page
+
+## Chapter 70, Page
+
+## Chapter 71, Page
+
+## Chapter 72, Page
+
+## Chapter 73, Page
+
+## Chapter 74, Page
+
+## Chapter 75, Page
+
+## Chapter 76, Page
+
+## Chapter 77, Page
+
+## Chapter 78, Page
+
+## Chapter 79, Page
+
+## Chapter 80, Page
+
+## Chapter 81, Page
+
+## Chapter 82, Page
+
+## Chapter 83, Page
+
+## Chapter 84, Page
+
+## Chapter 85, Page
+
+## Chapter 86, Page
+
+## Chapter 87, Page
+
+## Chapter 88, Page
+
+## Chapter 89, Page
+
+## Chapter 90, Page
+
+## Chapter 91, Page 999
 
 ## People
 
