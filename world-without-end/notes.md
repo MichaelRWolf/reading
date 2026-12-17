@@ -100,6 +100,29 @@ Page: absent
 - **Mattie**: tells Caris the truth about Griselda's pregnancy.
 - **Carlus**: refuses to expedite the bridge and dishonors Edmond.
 
+### Relationships
+
+#### Family relationships
+
+```mermaid
+graph TD
+  Edmond -- brother --- Anthony
+  Edmond -- father of --> Caris
+  Merthin -- husband of --- Griselda
+  Merthin -- father of --> Child
+  Griselda -- mother of --> Child
+```
+
+#### Non-family relationships
+
+```mermaid
+graph TD
+  Carlus -- refuses and dishonors --> Edmond
+  Elfric -- boss of --> Merthin
+  Caris -- works with --- Petra
+  Mattie -- tells the truth to --> Caris
+```
+
 ## References
 
 - Follett, K. (2007). *World without end*. Dutton.
